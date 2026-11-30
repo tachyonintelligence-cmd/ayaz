@@ -1,2 +1,5 @@
-# ayaz
-Digital visiting card — Ayaz [cb:821eeb4e-2f73-40b3-a78b-0f1d04c3ccbb]
+# Ayaz — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/ayaz/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
